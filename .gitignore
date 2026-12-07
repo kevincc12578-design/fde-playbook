@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+*.m4a
+*.wav
+*.mp3
+.venv*/
+__pycache__/
