@@ -4,6 +4,8 @@
 
 - **在线交互百科白板（GitHub Pages）**：https://kevincc12578-design.github.io/fde-playbook/
 - **在线一屏总图（支持画笔批注 / 全屏）**：https://kevincc12578-design.github.io/fde-playbook/overview.html
+- **在线 21 页手绘白板 PPT**：https://kevincc12578-design.github.io/fde-playbook/slides.html
+- **开箱即用离线压缩包（免 Git 一键下载解压双击即看）**：[Releases v1.0.0](https://github.com/kevincc12578-design/fde-playbook/releases/latest)
 - **核心信源**：2026-12-05 何境舟（[@hejingzhouai](https://x.com/hejingzhouai)）× 陈大黄（[@realchendahuang](https://x.com/realchendahuang)）× KOSX（[@KOSX_ai](https://x.com/KOSX_ai)）X Space 闭门深谈（总时长 `01:58:20`，540+ 实时在线，4.9 万字精校）
 
 ---
@@ -22,6 +24,7 @@
 | :--- | :--- |
 | [docs/index.html](docs/index.html) | **交互式全量百科白板**（离线单文件，零外部依赖）：含 8 大展区、30 条带时间戳原声金句、20 个行业术语、三大定价锚点速算器、客户四不接红绿灯打分器、5 套一键复制实战剧本、221 条精校逐字稿秒搜 |
 | [docs/overview.html](docs/overview.html) | **一屏架构总图交互网页**（支持 `D` 画笔 / `F` 全屏 / `H` 隐栏 / `P` 打印） |
+| [docs/slides.html](docs/slides.html) | **21 页手绘白板演示 PPT**（支持键盘翻页、适合团队内训与分享演示） |
 | [assets/fde-overview-4k.png](assets/fde-overview-4k.png) | **4K 一屏总图 PNG**（1.29 MB，适合直接保存、打印或团队内部分享） |
 | [FDE实战全量整理_何境舟XSpace.md](FDE实战全量整理_何境舟XSpace.md) | **全量精编长文版**（含 L0→L2 骨相矩阵、完整时间轴、6 大模块深度拆解与原声金句索引） |
 | [encyclopedia/volumes/](encyclopedia/volumes/) | **四大专题全量分卷 Markdown**（本质与商业演进 / 谈钱定价与筛客 / 生产防幻觉与组织制度 / 6 位现场 Q&A 与生态索引） |
